@@ -10,3 +10,7 @@ QR Coder Studio is a customizable QR code creation website for making branded, p
 - Runs QR generation in the browser for privacy.
 
 The source code for this project is kept in a private repository. Public releases are published here.
+
+## Live Site
+
+https://qr-coder-studio.ajayikayode001.chatgpt.site
